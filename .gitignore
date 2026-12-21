@@ -1,0 +1,21 @@
+# Secrets and local config
+.env
+*.pem
+*.key
+*.pfx
+local.settings.json
+secrets*
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# Python / Node / editor
+.venv/
+__pycache__/
+node_modules/
+.vscode/
+.DS_Store
